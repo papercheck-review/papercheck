@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Private setup</title>
+<style>body{margin:0;font:1.1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1b2238;background:#f1f3f9}main{max-width:620px;margin:12vh auto;padding:0 24px}h1{font:700 2.2rem/1.2 Palatino,Georgia,serif}a{color:#1b2238}input{width:100%;box-sizing:border-box;font:inherit;padding:11px;border:1px solid #8c94aa;border-radius:5px}button{margin-top:14px;background:#1b2238;color:#fff;border:0;border-radius:5px;padding:13px 24px;font:600 1rem system-ui,sans-serif;cursor:pointer}</style></head><body><main>
+<h1>Private setup (delete this page afterwards)</h1>
+<p>Type the email address where you want to receive papers. It goes only to FormSubmit and is not saved in your website. FormSubmit will then email you a confirmation link and your private form code.</p>
+<form method="POST" id="s"><label for="a">Your new email address</label><input id="a" type="email" required>
+<input type="hidden" name="message" value="Setup test"><button>Activate my form</button></form>
+<script>document.getElementById("s").addEventListener("submit",function(){this.action="https://formsubmit.co/"+encodeURIComponent(document.getElementById("a").value.trim())})</script>
+</main></body></html>
